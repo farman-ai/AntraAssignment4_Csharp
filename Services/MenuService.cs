@@ -36,9 +36,21 @@ namespace Assignment04.Services {
                 Console.Write("\n Select Choice: ");
                 string c = Console.ReadLine();
                switch (c) {
-                    case "1": Console.Write("Value to push: "); _stack.Push(Console.ReadLine()); break;
-                    case "2": Console.WriteLine("Popped: " + _stack.Pop()); Console.ReadKey(); break;
+                    case "1": 
+                        Console.Write("Value to push: "); 
+                        _stack.Push(Console.ReadLine()); 
+                        break;
+                    case "2":
+                        var poppedItem = _stack.Pop();
+                        if (poppedItem == null || poppedItem.Equals(default(string))) {
+                            Console.WriteLine("Stack is empty. Not able to pop.");
+                        } else {
+                            Console.WriteLine("Popped: " + poppedItem);
+                        }
+                        Console.ReadKey(); 
+                        break;
                     case "3": Console.WriteLine("Count: " + _stack.Count()); Console.ReadKey(); break;
+                    default: Console.WriteLine("Invalid choice. Please select 1, 2, 3 or 0."); Console.ReadKey(); break;
                     case "0": return;
                 }   
             }
@@ -57,6 +69,7 @@ namespace Assignment04.Services {
                     case "3": Console.Write("Val: "); Console.WriteLine("Exists: " + _list.Contains(Console.ReadLine())); Console.ReadKey(); break;
                     case "4": Console.Write("Val: "); string v = Console.ReadLine(); Console.Write("Idx: "); _list.InsertAt(v, int.Parse(Console.ReadLine())); break;
                     case "5": Console.Write("Idx: "); Console.WriteLine("Found: " + _list.Find(int.Parse(Console.ReadLine()))); Console.ReadKey(); break;
+                        default: Console.WriteLine("Invalid choice. Please select 1, 2, 3, 4, 5 or 0."); Console.ReadKey(); break;
                 }
             }
         }
@@ -96,6 +109,7 @@ namespace Assignment04.Services {
                         Console.ReadKey();
                         break;
                     case "5": _repo.Save(); Console.ReadKey(); break;
+                        default: Console.WriteLine("Invalid choice. Please select 1, 2, 3, 4, 5 or 0."); Console.ReadKey(); break;
                 }
             }
         }
