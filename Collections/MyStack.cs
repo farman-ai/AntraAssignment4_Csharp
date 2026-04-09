@@ -20,10 +20,15 @@ public class MyStack<T>
     public T Pop()
     {
         int lastIndex = _items.Count - 1;
+        if(lastIndex>0){
         T item = _items[lastIndex];
         _items.RemoveAt(lastIndex);
-        return item; 
+        return item; }
+        else{
+            Console.WriteLine("Stack is empty");
+            return null;
+        };
+        }
     }
     
     
-}
