@@ -1,0 +1,14 @@
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/bin/Debug/net10.0/AIISGNMENT04
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/bin/Debug/net10.0/AIISGNMENT04.deps.json
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/bin/Debug/net10.0/AIISGNMENT04.runtimeconfig.json
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/bin/Debug/net10.0/AIISGNMENT04.dll
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/bin/Debug/net10.0/AIISGNMENT04.pdb
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.AssemblyInfoInputs.cache
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.AssemblyInfo.cs
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.csproj.CoreCompileInputs.cache
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.dll
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/refint/AIISGNMENT04.dll
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.pdb
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/AIISGNMENT04.genruntimeconfig.cache
+/Users/mac/RiderProjects/AIISGNMENT04_01/AIISGNMENT04/obj/Debug/net10.0/ref/AIISGNMENT04.dll
